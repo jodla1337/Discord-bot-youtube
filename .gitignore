@@ -1,3 +1,4 @@
 .*
 !.gitignore
-/queue/*
+/queue/*/
+test.py
